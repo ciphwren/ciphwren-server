@@ -57,7 +57,7 @@ python-dotenv==1.2.4
     # via uvicorn
 pyyaml==6.0.3
     # via uvicorn
-redis==8.2.0b1
+redis==8.2.1b1
     # via -r requirements.in
 segno==1.6.6
     # via -r requirements.in
