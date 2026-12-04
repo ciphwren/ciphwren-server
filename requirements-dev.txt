@@ -16,7 +16,7 @@ click==8.5.0
     # via
     #   -c requirements.txt
     #   pip-tools
-coverage==7.17.5
+coverage==7.18.0
     # via -r requirements-dev.in
 django==5.2.19
     # via
