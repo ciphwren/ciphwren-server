@@ -1,5 +1,8 @@
 # Changelog
 
+## Version 0.17.1
+- Moved to the Ciphwren GitHub organization: the images are now published as `ghcr.io/ciphwren/ciphwren-server` and `ghcr.io/ciphwren/ciphwren-server/test-server`, which the deploy files now use
+
 ## Version 0.17.0
 - Admin 2FA: with `ETEBASE_ADMIN_2FA=true` the admin site needs a code from an authenticator app (or a one-time backup code) after the password; `manage.py setup_admin_2fa` sets it up. Off by default
 - Update FastAPI to 0.165.0 and pydantic to 2.14.4
