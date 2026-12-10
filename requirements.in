@@ -1,10 +1,10 @@
-django>=5.2.19,<6.0
+django>=5.2.20,<6.0
 # TOTP for the admin site (ETEBASE_ADMIN_2FA); segno draws the setup QR code in the terminal
 django-otp
 segno
 msgpack
 pynacl
-fastapi>=0.165.0
+fastapi>=0.165.1
 pydantic>=2.14.4
 typing_extensions
 uvicorn[standard]
