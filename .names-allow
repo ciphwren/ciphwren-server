@@ -1,0 +1,5 @@
+# path:regex — deliberate exceptions to scripts/check-names.sh
+# The README fork notice says the project is not affiliated with EteSync
+README.md:\[etesync\.com\]\(https://www\.etesync\.com\)
+# The OpenAPI description links the protocol documentation on purpose
+etebase_server/fastapi/main.py:https://docs\.etebase\.com
