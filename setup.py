@@ -4,7 +4,7 @@ setup(
     name="etebase_server",
     version="0.17.1",
     description="An Etebase (EteSync 2.0) server",
-    url="https://www.etebase.com/",
+    url="https://github.com/ciphwren/ciphwren-server",
     classifiers=[
         "Development Status :: 5 - Production/Stable",
         "Framework :: Django",
