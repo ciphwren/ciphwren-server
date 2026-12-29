@@ -27,7 +27,7 @@ django==5.2.20
     #   django-otp
 django-otp==1.8.1
     # via -r requirements.in
-fastapi==0.168.3
+fastapi==0.168.5
     # via -r requirements.in
 h11==0.16.0
     # via uvicorn
@@ -39,9 +39,9 @@ msgpack==1.2.4
     # via -r requirements.in
 opentelemetry-api==1.45.2
     # via fastapi
-psycopg==3.3.10
+psycopg==3.3.11
     # via -r requirements.in
-psycopg-binary==3.3.10
+psycopg-binary==3.3.11
     # via -r requirements.in
 pycparser==3.12
     # via cffi
