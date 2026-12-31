@@ -1,5 +1,10 @@
 # Changelog
 
+## Version 0.17.2
+- Security: update sqlparse to 0.6.1 (CVE-2026-112307)
+- Update Django to 5.2.20, FastAPI to 0.169.1, uvicorn to 0.58.0, psycopg to 3.3.11, django-otp to 1.8.1
+- Python 3.11 or newer is required when running from source (3.10 is end-of-life)
+
 ## Version 0.17.1
 - Moved to the Ciphwren GitHub organization: the images are now published as `ghcr.io/ciphwren/ciphwren-server` and `ghcr.io/ciphwren/ciphwren-server/test-server`, which the deploy files now use
 
