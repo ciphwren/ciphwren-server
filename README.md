@@ -17,7 +17,7 @@ the apps use the hosted one by default and take yours under "Advanced settings".
 
 ## Requirements
 
-Etebase requires Python 3.10 or newer and has a few Python dependencies (listed in `requirements.in`).
+Etebase requires Python 3.11 or newer and has a few Python dependencies (listed in `requirements.in`).
 
 ## From source
 
