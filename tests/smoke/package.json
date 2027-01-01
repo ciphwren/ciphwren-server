@@ -3,6 +3,6 @@
   "private": true,
   "description": "Checks a running test server with the real Etebase client",
   "dependencies": {
-    "etebase": "0.43.1"
+    "etebase": "0.45.0"
   }
 }
